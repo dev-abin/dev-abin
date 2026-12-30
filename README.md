@@ -1,6 +1,6 @@
 ### Hi, I'm Abin Dev
 
-AI/ML Engineer in Bengaluru with 5 years of experience building LLM agents, RAG and ML systems in Python.
+AI/ML Engineer in Bengaluru with 5+ years of experience building LLM agents, RAG and ML systems in Python.
 
 **Projects**
 - [enterprise-policy-assistant](https://github.com/dev-abin/enterprise-policy-assistant): a multi-agent RAG assistant that cites sources, asks for missing details and declines when no policy applies. It includes a test of one, two and three agents, and monitoring in Grafana.
